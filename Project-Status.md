@@ -8,7 +8,7 @@ Hi guys,
 
 the thread about the project status has been moved here and I closed the relative issue :)
  
-At this moment this will be the only topic in the wiky pages, since I have not time for other cool stuff like documentation! You know that I cover this development only with my spare time therefore it will be enough only have auto-generated docs ;) 
+At this moment this will be the only topic in the wiki pages, since I have not time for other cool stuff like documentation! You know that I cover this development only with my spare time therefore it will be enough only have auto-generated docs ;) 
 
 I split my effort on two side, the library itself and the [Termgram](https://github.com/enricostara/termgram) application (and I moved house, also..). This app is the only chance for me to directly understand if the library is "code-friendly" and most important if it works! and also is the only way to have the "how to" for you.
 
