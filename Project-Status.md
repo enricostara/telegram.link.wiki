@@ -12,7 +12,9 @@ yes, now we are able to send messages!!
 I suppose that a lot of other stuff currently could just work but they still need to be checked and tested 
 .. as always, I trust also in your support to discover what is good and what is still bad!
 
-let me know, bye!
+The ALPHA phase is started, let me know
+
+bye :)
 
 ***
 
