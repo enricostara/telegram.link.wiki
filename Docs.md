@@ -1,5 +1,3 @@
-### Docs
-
 [**telegram.link**](https://rawgit.com/enricostara/telegram.link/master/doc/telegram.link.html)
 * [static](https://rawgit.com/enricostara/telegram.link/master/doc/static.html)
 * [utility](https://rawgit.com/enricostara/telegram.link/master/doc/utility.html)
