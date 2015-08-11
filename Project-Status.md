@@ -2,6 +2,20 @@
 
 ***
 
+_Update August 2015_
+
+Hi guys,
+
+yes, now we are able to send messages!!
+
+.. but also we can get the user contacts, the open chats and the message history for each open chat... 
+I suppose that a lot of other stuff currently could just work but they still need to be checked and tested 
+.. as always, I trust also in your support to discover what is good and what is still bad!
+
+let me know, bye!
+
+***
+
 _Update June 2015_
 
 Hi guys,
